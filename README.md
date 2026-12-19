@@ -50,11 +50,11 @@ Acquis clés :
 ## Collecte terrain 
 -	Collecte de données terrain & Mobile GIS (QField, Mergin Maps, KoboCollect) : Conception de formulaires d'enquêtes numériques, levés topographiques et attributaires géolocalisés sur mobile, synchronisation terrain-bureau avec QGIS pour les diagnostics urbains, fonciers et l'évaluation immobilière.
 
-## Certifications et Formations Complémentaires
-*	Cartographie numérique et système d'information géographique l'IA générative – Slab (Février 2026)
-*	Pilotage et Cartographie par drone – Slab (Avril 2026)
+## Certifications et Formations Complémentaires	
+*	Modélisation spatiale et cartographie des risques sanitaires avec R, QGIS et ArcGIS - R USERS COMMUNITY (Décembre 2026)
 *	Introduction to Data Analytics – Coursera (Mai 2026)
-*	Modélisation spatiale et cartographie des risques sanitaires avec R, QGIS et ArcGIS - R USERS COMMUNITY (Décembre 2026
+*	Pilotage et Cartographie par drone – Slab (Avril 2026)
+*   Cartographie numérique et système d'information géographique l'IA générative – Slab (Février 2026)
 
 # Projets & Réalisations (À compléter)
 
