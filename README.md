@@ -49,7 +49,11 @@ Acquis clés :
 
 ## Collecte terrain 
 -	Collecte de données terrain & Mobile GIS (QField, Mergin Maps, KoboCollect) : Conception de formulaires d'enquêtes numériques, levés topographiques et attributaires géolocalisés sur mobile, synchronisation terrain-bureau avec QGIS pour les diagnostics urbains, fonciers et l'évaluation immobilière.
+-   Agent & Opérateur de Collecte de Données Terrain (SIG & Études Socio-économiques)
 
+* Enquêtes urbaines & infrastructures (Cotonou) : Collecte de données géolocalisées, comptage de flux et diagnostic de mobilité dans le cadre d'études de faisabilité pour la construction d'un parking automobile à Cotonou.
+* Enquêtes socio-économiques & ménages : Réalisation d'entretiens structurés auprès des ménages et d'acteurs économiques sur des thématiques variées (entrepreneuriat vert et populations vulnérables/travailleuses du sexe) dans le respect strict de l'éthique et de la confidentialité.
+  
 ## Certifications et Formations Complémentaires	
 *	Modélisation spatiale et cartographie des risques sanitaires avec R, QGIS et ArcGIS - R USERS COMMUNITY (Décembre 2026)
 *	Introduction to Data Analytics – Coursera (Mai 2026)
