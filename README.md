@@ -60,7 +60,7 @@ Acquis clés :
 *	Pilotage et Cartographie par drone – Slab (Avril 2026)
 *   Cartographie numérique et système d'information géographique l'IA générative – Slab (Février 2026)
 
-# Projets & Réalisations (À compléter)
+# Projets & Réalisations 
 
 -	Cartographie haute résolution de l'occupation du sol par drone — Djanglanmey (Grand-Popo)
 
