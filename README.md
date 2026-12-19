@@ -6,7 +6,7 @@
 
 Bienvenue sur mon portfolio ! Actuellement en Master de production et de gestion de l’information géospatiale à AFRIGIST (African Regional Institute for Geospatial Information Science and Technology), je combine l'analyse spatiale, la Photogrammétrie  par drone et l'expertise foncière pour accompagner les projets d'aménagement et de valorisation immobilière.
 
-	## Formation actuelle
+ ## Formation actuelle
 
 Master professionnel  de production et gestion de l’information géospatiale — AFRIGIST
 
@@ -28,12 +28,12 @@ Acquis clés :
 
 # Mes expériences professionnelles
 
-*	Prestataire sur le projet de géolocalisation et intégration des réseaux électriques et des abonnés (clientèle) dans le SIG/SBEE (plateforme géolocalisée/SIG réseaux et client) -Liber Technologies, Cotonou;Mai 2025- Septembre 2026
+##	Prestataire sur le projet de géolocalisation et intégration des réseaux électriques et des abonnés (clientèle) dans le SIG/SBEE (plateforme géolocalisée/SIG réseaux et client) -Liber Technologies, Cotonou;Mai 2025- Septembre 2026
 -	Participation à la réalisation de relevés géospatiaux avec Mergin Map pour le projet de géolocalisation des infrastructures de la SBEE sur le plan national
 -	Coordination des opérations de collecte de données géomatiques sur le terrain en utilisant des technologies GPS avancées. 
 -	Réalisation de vérifications terrain pour garantir la qualité des données géolocalisées des infrastructures.
 
-*	Cartographe-Géomaticien et Assistant d'Expert en Évaluation Immobilière et Urbanisme – NIARIC, Cotonou;Aout 2025 - Présent
+##	Cartographe-Géomaticien et Assistant d'Expert en Évaluation Immobilière et Urbanisme – NIARIC, Cotonou;Aout 2025 - Présent
 -	Expertise foncière et immobilière : Participation aux visites de terrain, relevés techniques, analyse du marché et rédaction de rapports d'estimation.
 -	Études urbaines : Analyse de l'occupation des sols, vérification de la conformité urbanistique et cartographie des parcelles.
 -	Appui décisionnel : Croisement des données cartographiques avec les paramètres juridiques et économiques des biens.
@@ -47,14 +47,14 @@ Acquis clés :
 -	Autres outils : GitHub, Canva, Suite bureautique.
 
 
-# # Collecte terrain 
+## Collecte terrain 
 -	Collecte de données terrain & Mobile GIS (QField, Mergin Maps, KoboCollect) : Conception de formulaires d'enquêtes numériques, levés topographiques et attributaires géolocalisés sur mobile, synchronisation terrain-bureau avec QGIS pour les diagnostics urbains, fonciers et l'évaluation immobilière.
 
-# # Certifications et Formations Complémentaires (À compléter)
--	Cartographie numérique et système d'information géographique l'IA générative – Slab (Février 2026)
--	Pilotage et Cartographie par drone – Slab (Avril 2026)
--	Introduction to Data Analytics – Coursera (Mai 2026)
--	Modélisation spatiale et cartographie des risques sanitaires avec R, QGIS et ArcGIS - R USERS COMMUNITY (Décembre 2026
+## Certifications et Formations Complémentaires
+*	Cartographie numérique et système d'information géographique l'IA générative – Slab (Février 2026)
+*	Pilotage et Cartographie par drone – Slab (Avril 2026)
+*	Introduction to Data Analytics – Coursera (Mai 2026)
+*	Modélisation spatiale et cartographie des risques sanitaires avec R, QGIS et ArcGIS - R USERS COMMUNITY (Décembre 2026
 
 # Projets & Réalisations (À compléter)
 
@@ -64,9 +64,20 @@ Projet de fin de cycle — ICAV (Abomey-Calavi)
 * Objectif : Produire une cartographie précise et actualisée de l'occupation des sols des terroirs de Djanglanmey afin d'appuyer la planification territoriale et foncière.
 * Méthodologie : Acquisition d'images aériennes par drone, traitement photogrammétrique (génération d'orthomosaïques), numérisation et classification des unités d'occupation du sol sous SIG.
 * Apports : Mise à disposition de données géospatiales fiables pour le diagnostic environnemental et l'aménagement local.
--	Étude SIG sur la dynamique d'occupation des sols
+![Carte Djanglanmey](./Carte-Djanglanmey.jpg)
 
-	# Me contacter
 
--	Email : laurianoh051@gmail.com
--	LinkedIn: https://www.linkedin.com/in/lauriano-houndjo-a5238a2b2?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+### Carte thématique - pobè
+![Carte de Pobe](<./CARTE DE POBE.jpg>)
+
+
+### Cartographie des zones de pâturage - Antenne Okpara (Numérisation)
+![Carte Paturage](<./MISE EN PAGE PATURAGE.jpg>)
+
+
+### Carte pédologique -Malanville 
+![Carte Malanville](<./pedologie mallanville.jpg>)
+
+## Me contacter
+*	Email : laurianoh051@gmail.com
+*	LinkedIn: https://www.linkedin.com/in/lauriano-houndjo-a5238a2b2
