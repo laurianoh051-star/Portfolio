@@ -1,0 +1,72 @@
+
+# Bonjour, je suis Lauriano 
+
+
+##  Cartographe – Géomaticien | Pilote de Drone | Urbanisme & Évaluation Immobilière
+
+Bienvenue sur mon portfolio ! Actuellement en Master de production et de gestion de l’information géospatiale à AFRIGIST (African Regional Institute for Geospatial Information Science and Technology), je combine l'analyse spatiale, la Photogrammétrie  par drone et l'expertise foncière pour accompagner les projets d'aménagement et de valorisation immobilière.
+
+	## Formation actuelle
+
+Master professionnel  de production et gestion de l’information géospatiale — AFRIGIST
+
+En cours
+	* Spécialisation en analyse spatiale, télédétection, gestion des bases de données géographiques et aide à la décision territoriale.
+
+*	Licence Professionnelle en cartographie et géomatique des territoires – Institut du Cadre de Vie (ICaV), Université d’Abomey-Calavi(UAC)
+
+Acquis clés : 
+*	Aménagement du territoire, cartographie, système d’information géographique(SIG) et gestion du cadre de vie.
+
+*	Mémoire de fin d’études : Cartographie de l’occupation du sol a base du drone dans les terroirs de Djanglanmey (Commune de Grand popo)
+
+*	Acquisition de données aériennes : Planification de vols, pilotage de drone et collecte d'images haute résolution pour la photogrammétrie et le suivi de terrain.
+
+*	Traitement et modélisation : Production d'orthophotos, de Modèles Numériques de Terrain (MNT/MNS) et de cartes thématiques.
+
+*	Analyse SIG : Gestion, structuration et croisement de données géospatiales pour l'aménagement du territoire.
+
+# Mes expériences professionnelles
+
+*	Prestataire sur le projet de géolocalisation et intégration des réseaux électriques et des abonnés (clientèle) dans le SIG/SBEE (plateforme géolocalisée/SIG réseaux et client) -Liber Technologies, Cotonou;Mai 2025- Septembre 2026
+-	Participation à la réalisation de relevés géospatiaux avec Mergin Map pour le projet de géolocalisation des infrastructures de la SBEE sur le plan national
+-	Coordination des opérations de collecte de données géomatiques sur le terrain en utilisant des technologies GPS avancées. 
+-	Réalisation de vérifications terrain pour garantir la qualité des données géolocalisées des infrastructures.
+
+*	Cartographe-Géomaticien et Assistant d'Expert en Évaluation Immobilière et Urbanisme – NIARIC, Cotonou;Aout 2025 - Présent
+-	Expertise foncière et immobilière : Participation aux visites de terrain, relevés techniques, analyse du marché et rédaction de rapports d'estimation.
+-	Études urbaines : Analyse de l'occupation des sols, vérification de la conformité urbanistique et cartographie des parcelles.
+-	Appui décisionnel : Croisement des données cartographiques avec les paramètres juridiques et économiques des biens.
+
+# Compétences & Outils
+
+-	SIG & Cartographie : QGIS, ArcGIS,ArcGIS Pro ,gestion de bases de données spatiales, analyses spatiales, classification d’occupation du sol ,sémiologie graphique.
+-	Drone & Photogrammétrie : Planification de mission, traitement d'images aériennes (Pix4D / Agisoft Metashape / WebODM), topographie.
+-	Urbanisme & Foncier : Diagnostic territorial, cadastre, évaluation de biens immobiliers, levés de terrain (GPS/GNSS).
+-	Programmation, statistique, Analyse Spatiale (R / RStudio) : Traitement et nettoyage de jeux de données, analyse statistique (enquêtes terrain, manipulation de données vectorielles et matricielles (sf, terra, ggplot2) et automatisation de flux de travail géospatiaux.
+-	Autres outils : GitHub, Canva, Suite bureautique.
+
+
+# # Collecte terrain 
+-	Collecte de données terrain & Mobile GIS (QField, Mergin Maps, KoboCollect) : Conception de formulaires d'enquêtes numériques, levés topographiques et attributaires géolocalisés sur mobile, synchronisation terrain-bureau avec QGIS pour les diagnostics urbains, fonciers et l'évaluation immobilière.
+
+# # Certifications et Formations Complémentaires (À compléter)
+-	Cartographie numérique et système d'information géographique l'IA générative – Slab (Février 2026)
+-	Pilotage et Cartographie par drone – Slab (Avril 2026)
+-	Introduction to Data Analytics – Coursera (Mai 2026)
+-	Modélisation spatiale et cartographie des risques sanitaires avec R, QGIS et ArcGIS - R USERS COMMUNITY (Décembre 2026
+
+# Projets & Réalisations (À compléter)
+
+-	Cartographie haute résolution de l'occupation du sol par drone — Djanglanmey (Grand-Popo)
+
+Projet de fin de cycle — ICAV (Abomey-Calavi)
+* Objectif : Produire une cartographie précise et actualisée de l'occupation des sols des terroirs de Djanglanmey afin d'appuyer la planification territoriale et foncière.
+* Méthodologie : Acquisition d'images aériennes par drone, traitement photogrammétrique (génération d'orthomosaïques), numérisation et classification des unités d'occupation du sol sous SIG.
+* Apports : Mise à disposition de données géospatiales fiables pour le diagnostic environnemental et l'aménagement local.
+-	Étude SIG sur la dynamique d'occupation des sols
+
+	# Me contacter
+
+-	Email : laurianoh051@gmail.com
+-	LinkedIn: https://www.linkedin.com/in/lauriano-houndjo-a5238a2b2?utm_source=share_via&utm_content=profile&utm_medium=member_ios
