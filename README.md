@@ -28,15 +28,15 @@ Acquis clés :
 
 # Mes expériences professionnelles
 
-##	Prestataire sur le projet de géolocalisation et intégration des réseaux électriques et des abonnés (clientèle) dans le SIG/SBEE (plateforme géolocalisée/SIG réseaux et client) -Liber Technologies, Cotonou;Mai 2025- Septembre 2026
--	Participation à la réalisation de relevés géospatiaux avec Mergin Map pour le projet de géolocalisation des infrastructures de la SBEE sur le plan national
--	Coordination des opérations de collecte de données géomatiques sur le terrain en utilisant des technologies GPS avancées. 
--	Réalisation de vérifications terrain pour garantir la qualité des données géolocalisées des infrastructures.
-
 ##	Cartographe-Géomaticien et Assistant d'Expert en Évaluation Immobilière et Urbanisme – NIARIC, Cotonou;Aout 2025 - Présent
 -	Expertise foncière et immobilière : Participation aux visites de terrain, relevés techniques, analyse du marché et rédaction de rapports d'estimation.
 -	Études urbaines : Analyse de l'occupation des sols, vérification de la conformité urbanistique et cartographie des parcelles.
 -	Appui décisionnel : Croisement des données cartographiques avec les paramètres juridiques et économiques des biens.
+
+##	Prestataire sur le projet de géolocalisation et intégration des réseaux électriques et des abonnés (clientèle) dans le SIG/SBEE (plateforme géolocalisée/SIG réseaux et client) -Liber Technologies, Cotonou;Mai 2025- Septembre 2026
+-	Participation à la réalisation de relevés géospatiaux avec Mergin Map pour le projet de géolocalisation des infrastructures de la SBEE sur le plan national
+-	Coordination des opérations de collecte de données géomatiques sur le terrain en utilisant des technologies GPS avancées. 
+-	Réalisation de vérifications terrain pour garantir la qualité des données géolocalisées des infrastructures.
 
 # Compétences & Outils
 
