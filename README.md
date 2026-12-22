@@ -11,7 +11,7 @@ Bienvenue sur mon portfolio ! Actuellement en Master de production et de gestion
 Master professionnel  de production et gestion de l’information géospatiale — AFRIGIST
 
 En cours
-	* Spécialisation en analyse spatiale, télédétection, gestion des bases de données géographiques et aide à la décision territoriale.
+	* Spécialisation en analyse spatiale, télédétection, gestion des bases de données géographiques,photogrammétrie et aide à la décision territoriale.
 
 *	Licence Professionnelle en cartographie et géomatique des territoires – Institut du Cadre de Vie (ICaV), Université d’Abomey-Calavi(UAC)
 
