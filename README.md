@@ -70,7 +70,7 @@ Projet de fin de cycle — ICAV (Abomey-Calavi)
 * Apports : Mise à disposition de données géospatiales fiables pour le diagnostic environnemental et l'aménagement local.
 
   
- ![Orthoimage](./Orthoimage_OCS_Djanglanmey.jpg)
+ ![Orthoimage](./Orthoimage_OCS_Djanglanmey.png)
 
 
 ![Carte Djanglanmey](./Carte-Djanglanmey.jpg)
