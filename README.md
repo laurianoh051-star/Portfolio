@@ -75,8 +75,7 @@ Projet de fin de cycle — ICAV (Abomey-Calavi)
 ![Carte de Pobe](<./CARTE DE POBE.jpg>)
 
 
-### Cartographie des zones de pâturage - Antenne Okpara (Numérisation)
-![Carte Paturage](<./MISE EN PAGE PATURAGE.jpg>)
+
 
 
 ### Carte pédologique -Malanville 
