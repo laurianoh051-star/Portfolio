@@ -68,18 +68,16 @@ Projet de fin de cycle — ICAV (Abomey-Calavi)
 * Objectif : Produire une cartographie précise et actualisée de l'occupation des sols des terroirs de Djanglanmey afin d'appuyer la planification territoriale et foncière.
 * Méthodologie : Acquisition d'images aériennes par drone, traitement photogrammétrique (génération d'orthomosaïques), numérisation et classification des unités d'occupation du sol sous SIG.
 * Apports : Mise à disposition de données géospatiales fiables pour le diagnostic environnemental et l'aménagement local.
-
+### Orthoimage - Djanglanmey
   
  ![Orthoimage](./Orthoimage_OCS_Djanglanmey.png)
 
-
+### Occupation du sol - Djanglanmey
 ![Carte Djanglanmey](./Carte-Djanglanmey.jpg)
 
 
 ### Carte thématique - pobè
 ![Carte de Pobe](<./CARTE DE POBE.jpg>)
-
-
 
 
 
